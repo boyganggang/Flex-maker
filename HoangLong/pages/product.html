@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Flex$maker — Look Book</title>
+
+    <!-- Đường dẫn ra ngoài thư mục pages -->
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/product.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <!-- Logo quay lại trang chủ -->
+        <a href="../index.html" class="logo">Flex$maker</a>
+
+        <!-- Menu điều hướng -->
+        <nav class="nav-menu">
+          <a href="../index.html">HOME</a>
+          <a href="../index.html#new">NEW ARRIVALS</a>
+          <a href="../index.html#shop">SHOP</a>
+        </nav>
+
+        <!-- Nút đăng ký / đăng nhập -->
+        <div class="header-actions">
+          <a href="./logout.html" class="link">Đăng ký</a>
+          <a href="./login.html" class="link">Đăng nhập</a>
+          <button id="cartBtnProduct" class="icon-btn">
+            🛒 (<span id="cartCountProduct">0</span>)
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container product-page">
+      <div id="productWrap" class="product-wrap">
+        <!-- injected dynamically by product.js -->
+      </div>
+
+      <section class="other-products">
+        <h3>OTHER PRODUCTS</h3>
+        <div id="otherGrid" class="grid grid-4"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div>© <span id="year2"></span> Flex$maker</div>
+      </div>
+    </footer>
+
+    <!-- Cart modal -->
+    <div id="cartModalProduct" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button id="closeCartProduct" class="close-btn">✕</button>
+        <h3>Giỏ hàng</h3>
+        <div id="cartItemsProduct" class="cart-items"></div>
+        <div class="cart-footer">
+          <div>Tổng: <strong id="cartTotalProduct">0₫</strong></div>
+          <div>
+            <button id="checkoutBtnProduct" class="btn primary">
+              Thanh toán
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="../js/api.js"></script>
+    <script src="../js/product.js"></script>
+  </body>
+</html>
